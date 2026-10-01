@@ -1,6 +1,6 @@
 cask "zul" do
   version "0.2.0"
-  sha256 "cf74c5d7f08dbb1ef58fe3aa19b6f06d595e5c5886af357e781eaa2d9887afb5"
+  sha256 "dd501cc364895ee59396fecf91aa78b2627083d23e242132095da89ab1853cb8"
 
   url "https://github.com/atleugim/zul/releases/download/v#{version}/Zul-#{version}.dmg"
   name "Zul"
