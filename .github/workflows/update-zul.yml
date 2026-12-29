@@ -1,0 +1,26 @@
+name: update zul
+
+on:
+  # Zul's release workflow starts it.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-zul
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="$(./scripts/update-zul.sh)"
+          git diff --quiet && { echo "Already at $version"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update zul to $version" Casks/zul.rb
+          git push

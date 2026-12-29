@@ -12,6 +12,8 @@ brew install --cask atleugim/tap/zul
 
 Zul isn't notarized by Apple. The cask removes the quarantine flag after installing, so macOS doesn't block its first launch.
 
+Each release of Zul updates the cask. If one did not, run "update zul" from the Actions tab.
+
 ## Visr
 
 A desktop window onto the terminals and coding agents that herdr-core runs. See [atleugim/visr](https://github.com/atleugim/visr).
