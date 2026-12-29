@@ -1,9 +1,7 @@
 name: update visr
 
 on:
-  schedule:
-    - cron: "17 */6 * * *"
-  # From the Actions tab, to not wait after a release.
+  # Visr's release workflow starts it.
   workflow_dispatch:
 
 permissions:

@@ -22,4 +22,4 @@ brew install --cask atleugim/tap/visr
 
 Visr isn't notarized by Apple. The cask removes the quarantine flag after installing, so macOS doesn't block its first launch.
 
-A workflow looks for a new release every six hours and updates the cask. To not wait, run "update visr" from the Actions tab.
+Each release of Visr updates the cask. If one did not, run "update visr" from the Actions tab.
