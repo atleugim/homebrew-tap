@@ -1,6 +1,6 @@
 cask "visr" do
-  version "0.5.1"
-  sha256 "fe895e5b7237b0213e53973c4c92cc08d6e85c4af7cf95ed3b81157db53617e1"
+  version "0.6.0"
+  sha256 "f6eb6ac67ed319c3e382bdf766036c81c709db93a2d3da610f00345bd62bbdf3"
 
   url "https://github.com/atleugim/visr/releases/download/v#{version}/visr-v#{version}-macos-universal.dmg"
   name "Visr"
